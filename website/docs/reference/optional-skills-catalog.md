@@ -145,6 +145,7 @@ hermes skills uninstall <skill-name>
 | Skill | Description |
 |-------|-------------|
 | [**fitness-nutrition**](../user-guide/skills/optional/health/health-fitness-nutrition.md) | Workout planning, macros, and body metrics via wger/USDA. |
+| [**medical-travel-followups**](../user-guide/skills/optional/health/health-medical-travel-followups.md) | Patient reminders for medical travel and recovery. |
 | [**neuroskill-bci**](../user-guide/skills/optional/health/health-neuroskill-bci.md) | Use live BCI cognitive and mood state from NeuroSkill. |
 
 ## mcp
